@@ -10,7 +10,7 @@ class connection {
 
     public static function createConn() {
         $capsule = new DB;
-        $capsule->addConnection(parse_ini_file("./config/config.ini"));
+        $capsule->addConnection(parse_ini_file(__DIR__ . "/../config/config.ini"));
         $capsule->setAsGlobal();
         $capsule->bootEloquent();
     }
